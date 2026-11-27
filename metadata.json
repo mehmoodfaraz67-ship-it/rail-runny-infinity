@@ -1,0 +1,6 @@
+{
+  "name": "Railrunner",
+  "description": "An original 3D endless subway runner with procedural tracks, unlockable runners, power-ups, and responsive keyboard and swipe controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
